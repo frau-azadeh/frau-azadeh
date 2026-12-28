@@ -145,7 +145,7 @@
   Interested in Front-End Developer roles, especially working with
   <strong>React, Next.js, TypeScript, and modern web technologies.</strong>
 
-  <br/><br/>
+<br/>
 
   Let's build something amazing together! ✨
 </p>
