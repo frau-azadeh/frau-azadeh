@@ -97,8 +97,19 @@
 ## 📊 GitHub Overview
 
 <p align="center">
-  <img width="49%" src="https://github-stats-extended.vercel.app/api?username=frau-azadeh&show_icons=true&hide_border=true&bg_color=0D0B14&title_color=B57BFF&text_color=D8C9EF&icon_color=A855F7&ring_color=8B5CF6&show=reviews,prs_merged,prs_merged_percentage" alt="GitHub overview: commits, pull requests, reviews and stars" />
-  <img width="49%" src="https://github-stats-extended.vercel.app/api/top-langs/?username=frau-azadeh&layout=compact&langs_count=8&hide_border=true&bg_color=0D0B14&title_color=B57BFF&text_color=D8C9EF&text_bold=true" alt="Most used programming languages" />
+  <img
+    src="https://github-stats-extended.vercel.app/api?username=frau-azadeh&show_icons=true&hide_border=true&bg_color=0D0B14&title_color=B57BFF&text_color=D8C9EF&icon_color=A855F7&ring_color=8B5CF6&show=reviews,prs_merged,prs_merged_percentage"
+    width="100%"
+    alt="GitHub Statistics"
+  />
+</p>
+
+<p align="center">
+  <img
+    src="https://github-stats-extended.vercel.app/api/top-langs/?username=frau-azadeh&layout=compact&langs_count=6&hide_border=true&bg_color=0D0B14&title_color=B57BFF&text_color=D8C9EF"
+    width="100%"
+    alt="Most Used Languages"
+  />
 </p>
 
 ---
@@ -106,7 +117,11 @@
 ## 🔥 Coding Streak
 
 <p align="center">
-  <img width="80%" src="https://streak-stats.demolab.com?user=frau-azadeh&hide_border=true&background=0D0B14&ring=8B5CF6&fire=A78BFA&currStreakLabel=C4B5FD&sideLabels=C4B5FD&currStreakNum=F5F3FF&sideNums=F5F3FF&dates=9B8BB8&stroke=6D28D9" alt="Current and longest GitHub contribution streak" />
+  <img
+    src="https://streak-stats.demolab.com?user=frau-azadeh&hide_border=true&background=0D0B14&ring=8B5CF6&fire=A78BFA&currStreakLabel=C4B5FD&sideLabels=C4B5FD&currStreakNum=F5F3FF&sideNums=F5F3FF&dates=9B8BB8&stroke=6D28D9"
+    width="100%"
+    alt="GitHub Contribution Streak"
+  />
 </p>
 
 ---
