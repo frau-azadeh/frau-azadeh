@@ -1,5 +1,5 @@
 <p align="center">
-<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=24&pause=1000&color=F75C7E&center=true&vCenter=true&width=600&height=45&lines=Hi+I'm+Azadeh+%F0%9F%8C%BB;Front-end+Developer+from+Iran+%E2%9D%A4%EF%B8%8F+%F0%9F%A4%8D+%F0%9F%92%9A;React+%7C+Next.js+%7C+TypeScript+%7C+Tailwind" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=24&pause=1000&color=B57BFF&center=true&vCenter=true&width=600&height=45&lines=Hi+I'm+Azadeh+%F0%9F%8C%BB;Front-end+Developer+from+Iran+%E2%9D%A4%EF%B8%8F+%F0%9F%A4%8D+%F0%9F%92%9A;React+%7C+Next.js+%7C+TypeScript+%7C+Tailwind" alt="Typing SVG" />
 </p>
 
 <div align="left">
@@ -94,15 +94,19 @@
 
 ---
 
-## 💻 Most Used Languages
+## 📊 GitHub Overview
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=frau-azadeh&show_icons=true&hide_rank=false&rank_icon=default&theme=github_dark&hide_border=true" alt="Azadeh's GitHub stats, total stars and rank" />
+  <img width="49%" src="https://github-stats-extended.vercel.app/api?username=frau-azadeh&show_icons=true&hide_border=true&bg_color=0D0B14&title_color=B57BFF&text_color=D8C9EF&icon_color=A855F7&ring_color=8B5CF6&show=reviews,prs_merged,prs_merged_percentage" alt="GitHub overview: commits, pull requests, reviews and stars" />
+  <img width="49%" src="https://github-stats-extended.vercel.app/api/top-langs/?username=frau-azadeh&layout=compact&langs_count=8&hide_border=true&bg_color=0D0B14&title_color=B57BFF&text_color=D8C9EF&text_bold=true" alt="Most used programming languages" />
 </p>
 
+---
+
+## 🔥 Coding Streak
+
 <p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=frau-azadeh&theme=github_dark" alt="Repositories per language" />
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=frau-azadeh&theme=github_dark" alt="Most committed languages" />
+  <img width="80%" src="https://streak-stats.demolab.com?user=frau-azadeh&hide_border=true&background=0D0B14&ring=8B5CF6&fire=A78BFA&currStreakLabel=C4B5FD&sideLabels=C4B5FD&currStreakNum=F5F3FF&sideNums=F5F3FF&dates=9B8BB8&stroke=6D28D9" alt="Current and longest GitHub contribution streak" />
 </p>
 
 ---
@@ -115,21 +119,61 @@
 
 ---
 
-## 📚 Articles & Writings
+## 💜 Open to Opportunities
 
-I enjoy sharing what I learn about frontend development, design principles, and practical coding tips.  
-Here are some of the articles I've published on [Medium](https://medium.com/@designweb.azadeh):
+<p >
+  I'm open to exciting opportunities to collaborate with international teams
+  and contribute to meaningful web projects.
 
-- [🧠 What is React Forget and Why It Matters](https://medium.com/@designweb.azadeh/what-is-react-forget-and-why-it-matters-7a9823e0877f)  
-  A simple breakdown of React Forget and how it impacts rendering and performance.
+  <br/>
 
-- [🔄 State Persistence in React Apps with Redux Persist](https://medium.com/@designweb.azadeh/state-persistence-in-react-apps-with-redux-persist-37a29f5c8fd1)  
-  How to keep your Redux state intact across refreshes and app restarts.
+  Interested in Front-End Developer roles, especially working with
+  <strong>React, Next.js, TypeScript, and modern web technologies.</strong>
 
-- [⚙️ Static Button Component: Static vs Dynamic Components in React + TypeScript](https://medium.com/@designweb.azadeh/static-button-componentstatic-vs-dynamic-components-in-react-and-typescript-29a0c09e1f49)  
-  A practical comparison of static and dynamic components, and when to use each.
+  <br/><br/>
 
-➡️ [View all articles on Medium »](https://medium.com/@designweb.azadeh)
+  Let's build something amazing together! ✨
+</p>
+
+---
+
+## 📚 Articles & Technical Writing
+
+<p align="center">
+  Sharing knowledge, exploring frontend concepts,
+  and writing about things I learn along the way.
+</p>
+
+<table width="100%">
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🧠 React Forget</h3>
+      <p>What is React Forget and Why It Matters</p>
+      <p>Understanding automatic memoization and its impact on React rendering and performance.</p>
+      <a href="https://medium.com/@designweb.azadeh/what-is-react-forget-and-why-it-matters-7a9823e0877f">
+        <img src="https://img.shields.io/badge/Read_Article-6C35A8?style=flat&logo=medium&logoColor=white" />
+      </a>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🔄 Redux Persist</h3>
+      <p>State Persistence in React Apps with Redux Persist</p>
+      <p>Keeping application state intact across page refreshes and app restarts.</p>
+      <a href="https://medium.com/@designweb.azadeh/state-persistence-in-react-apps-with-redux-persist-37a29f5c8fd1">
+        <img src="https://img.shields.io/badge/Read_Article-6C35A8?style=flat&logo=medium&logoColor=white" />
+      </a>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2" valign="top">
+      <h3>⚙️ React + TypeScript</h3>
+      <p>Static Button Component: Static vs Dynamic Components in React + TypeScript</p>
+      <p>A practical comparison of static and dynamic components and when to use each approach.</p>
+      <a href="https://medium.com/@designweb.azadeh/static-button-componentstatic-vs-dynamic-components-in-react-and-typescript-29a0c09e1f49">
+        <img src="https://img.shields.io/badge/Read_Article-6C35A8?style=flat&logo=medium&logoColor=white" />
+      </a>
+    </td>
+  </tr>
+</table>
 
 ---
 
